@@ -1,0 +1,8 @@
+Metadata-Version: 2.4
+Name: Bluestock_mf_capstone
+Version: 0.1
+Author: Ashmit Shukla
+Requires-Dist: numpy
+Requires-Dist: pandas
+Dynamic: author
+Dynamic: requires-dist
